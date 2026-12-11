@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.raytracer1/3d2holo-mcp",
+  "title": "3D2HOLO — 3D Hologram & Lenticular Print Studio",
+  "description": "Generate animated 3D hologram previews from photos, calculate lenticular print parameters & LPI pitch test charts, and get custom 3D photo print/poster quotes.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.3d2holo.com",
+  "repository": {
+    "url": "https://github.com/raytracer1/3d2holo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://backend.3d2holo.com/mcp"
+    }
+  ]
+}
